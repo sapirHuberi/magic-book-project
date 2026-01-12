@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <!-- איקון -->
+  <link rel="icon" type="icon" href="../images/לוגו-חדש.png" />
+</head>
+
+<body  style="margin: 0px;">
+
+  <!-- סרגל ניווט לכל האתר -->
+
+  <nav class="menu">
+    <!-- כפתור התפריט למובייל -->
+    <label class="menu-toggle" for="menu-checkbox">&#9776;</label>
+    <input type="checkbox" id="menu-checkbox" />
+    <ul>
+      <li><a href="../pages/index.html"><img src="../images/לוגו-חדש.png"></a></li>
+      <!-- <li><a href="../pages/index.html">דף הבית</a></li>
+      <li> | </li> -->
+      <li><a href="../pages/adults.html">מבוגרים</a></li>
+      <!-- <li> | </li> -->
+      <li><a href="../pages/teenagers.html">נוער</a></li>
+      <!-- <li> | </li> -->
+      <li><a href="../pages/children.html">ילדים</a></li>
+    </ul>
+  </nav>
+
+  <!-- הכנסת קלט של שם המזמין    -->
+  <!-- רקע להזמנות -->
+  <div class="background-container"> 
+    <div class="order1">
+      <form action="../pages/Order confirmation.html">
+        <h1>הזמנת ספר:</h1>
+        <label for="userName"></label>
+        <input type="text" name="userName" required placeholder="שם פרטי" /><br>
+        <br>  
+        <label for="userName"></label>
+        <input type="text" name="userName" required placeholder="כתובת" /><br>
+        <br>
+        <label for="phone"></label>
+        <input        type="tel" 
+        id="phoneNumber" 
+        name="phoneNumber" 
+        pattern="\d{10}" 
+        maxlength="10" 
+        minlength="10" 
+        title="מספר טלפון חייב לכלול בדיוק 10 ספרות." 
+        required  required placeholder="טלפון"><br>
+        <br>
+        <label for="creditCard"></label>
+          <input 
+        type="text" 
+        id="creditCardNumber" 
+        name="creditCardNumber" 
+        maxlength="12" 
+        minlength="12" 
+        pattern="\d{12}" 
+        title="מספר כרטיס אשראי חייב לכלול בדיוק 12 ספרות." 
+        required 
+     required placeholder="פרטי אשראי"><br>
+        <br>
+        <input type="text" name="cardDate" required placeholder="תאריך תפוגה"><br>
+        <br>
+        <input type="text" name="cvv" required placeholder="cvv"><br>
+        <br>
+        <p>בחרו מבין האופציות:</p>
+          <input type="radio" name="option" required placeholder="משלוח-30"/> משלוח-30 ש"ח.<br>
+          <input type="radio" name="option" />איסוף עצמי-חינם.
+        <p>
+          <div class="submit">
+          <input type="submit" name="send" value="שלח" />
+          <input type="reset" name="reset" value="איפוס" />
+       </div>
+        </p>
+      </form>
+          </div>
+  </div>
+  <!-- כותרת תחתונה -->
+  <footer>
+    <p>כל הזכויות שמורות לספיר חוברי 
+     
+    </p>
+            </footer>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+/* עיצוב הסרגל ניווט */
+h1{
+    text-align: center;
+}
+nav ul{
+   list-style-type: none; 
+   padding: 10;
+   text-align: center;
+   background-color: antiquewhite;
+   margin: 0;
+}
